@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    min-height: 100vh;
+    position: relative;
+}
+
+.d-none {
+    display: none;
+}
+
+.list-according {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    padding: 2rem;
+    border: 1px solid #555555;
+    border-radius: 30px;
+    box-shadow: 0 10px 10px rgba(71, 48, 48, 0.2);
+}
+
+.list-according .according {
+    margin-bottom: 1rem;
+}
+
+.list-according .according .main-topic {
+    position: relative;
+    background-color: #555555;
+    color: #efffff;
+    padding: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    margin-bottom: 1rem;
+}
+
+.list-according .according .main-topic:hover {
+    background-color: #3d3d3d;
+}
+
+.list-according .according .main-topic .title {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.list-according .according .main-topic .toggle {
+    position: absolute;
+    top: 50%;
+    right: 2rem;
+    transform: translateY(-50%);
+}
+
+.list-according .according .main-topic .toggle svg {
+    width: 20px;
+    height: 20px;
+    fill: #efffff;
+    transition: 0.3s ease;
+}
+
+.list-according .according .content {
+    display: none;
+    /* max-height: 0; */
+    padding: 0.8rem 1rem;
+    border: 1px solid #3d3d3d;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.list-according .according .main-topic .toggle svg.active {
+    transform: rotate(45deg);
+}
+
+.list-according .according .content.active {
+    display: block;
+}
